@@ -40,7 +40,7 @@ recognizer = sr.Recognizer()
 def aiProcess(command):
     client = OpenAI(
         base_url="https://openrouter.ai/api/v1",
-        api_key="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",
+        api_key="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",
     )
 
     completion = client.chat.completions.create(
@@ -117,7 +117,7 @@ if __name__ == "__main__":
 
             if "hello" in command.lower():
                 active = True
-                speak("Bol kuch!")
+                speak("How can i help you")
                 continue
 
             if "exit" in command.lower() or "stop" in command.lower():
